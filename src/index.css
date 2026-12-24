@@ -1,0 +1,38 @@
+:root {
+  font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.4;
+  color: #f5f5f5;
+  background-color: #120c07;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --gold: #f4c95d;
+  --gold-dark: #9c7418;
+  --gold-light: #ffe8a8;
+  --text-soft: #d8eadc;
+  --card-back: repeating-linear-gradient(45deg, #b91c1c 0 6px, #8f1414 6px 12px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #3a2a1a 0%, #120c07 70%);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+input {
+  font: inherit;
+}
